@@ -1,4 +1,4 @@
 ### Hi there 👋
 
-- Currently learning [Golang](https://laurent.tech/skills)
-- Building up [Projects](https://laurent.tech/projects) on the side
+- Building up [Projects](https://laurent.tech/projects)
+- Learning [Golang](https://laurent.tech/skills) on the side
