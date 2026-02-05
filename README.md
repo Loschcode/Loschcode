@@ -1,4 +1,4 @@
 ### Hi there 👋
 
-- Building up [Projects](https://laurent.tech/projects)
-- Learning [Golang](https://laurent.tech/skills) on the side
+- Founder of [Linkbreakers](https://linkbreakers.com)
+- Always building up [Projects](https://laurent.tech/projects)
